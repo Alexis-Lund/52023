@@ -1,0 +1,6 @@
+tareas {
+    valor = 10;
+    si valor > 5 {
+        mostrar(valor);
+    }
+}

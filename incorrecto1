@@ -1,0 +1,4 @@
+tareas {
+    numero = 20
+    mostrar(numero);
+}

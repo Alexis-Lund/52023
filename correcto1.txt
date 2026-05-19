@@ -1,0 +1,4 @@
+tareas {
+    x = 15;
+    mostrar(x + 5);
+}
